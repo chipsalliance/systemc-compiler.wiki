@@ -17,7 +17,6 @@ ICSC is focused on productivity of design engineers with multiple features and a
 * Human-readable generated Verilog code
 * CMake based project, no pragmas and other code pollution
 * Fast translation procedure, seconds to a few minutes
-* Common components and memory libraries
 
 ## Getting started
 
