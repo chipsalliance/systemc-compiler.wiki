@@ -2,5 +2,5 @@
 
 Common SystemC Library has three parts:
 * [SingleSource library channels](https://github.com/chipsalliance/systemc-compiler/wiki/SingleSource-library)
-* Integer types and utility functions
+* [Types and utility functions](https://github.com/chipsalliance/systemc-compiler/wiki/Types-and-utility-functions)
 * [Immediate and temporal assertions](https://github.com/chipsalliance/systemc-compiler/wiki/Assertions-in-SystemC)
